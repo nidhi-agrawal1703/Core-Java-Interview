@@ -12,7 +12,7 @@ public class TestQueueMethods {
 		
 		Queue<String> q=new LinkedList<>();
 		
-		q.offer("One");
+		q.offer("One");//offer() will add the element
 		q.offer("Two");
 		q.add("Three");
 		
