@@ -11,7 +11,11 @@ public class Employee {
 		this.name=name;
 		this.salary=salary;
 	}
-	
+	/**
+	 * Compare current object with passed object
+	 * equals() is usually used while searching(contains()) and
+	 * removing an object(remove())
+	 */
 	@Override
 	public boolean equals(Object obj) {
 		System.out.println("In Equals");
@@ -30,7 +34,10 @@ public class Employee {
 		
 		return b;
 	}
-	
+	/**
+	 * Hashcode is a unique number that identifies an object in JVM
+	 * hashcode() is used while adding object as keys in hash collections
+	 */
 	@Override
 	public int hashCode() {
 		
