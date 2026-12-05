@@ -15,15 +15,20 @@ public class TestListHC {
 		Employee e2=new Employee(2,"Yash",1000000000);
 		Employee e3=new Employee(3,"Neha",100);
 		
+		Employee e4=new Employee(2,"Yash",1000000000);
+		
 		List list=new ArrayList();
 		
 		list.add(e1);
 		list.add(e2);
 		list.add(e3);
+		list.add(e4);
 		
 		System.out.println(list);
 		
-		System.out.println(list.contains(e2));
+		System.out.println("List size "+list.size());
+		
+		System.out.println(list.contains(e3));
 		//equals()is called 2 times comparing objects like e2.equals(e1),e2.equals(e2) 
 		//and upon finding the match returns true
 		

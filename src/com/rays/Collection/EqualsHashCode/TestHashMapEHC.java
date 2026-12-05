@@ -20,7 +20,7 @@ public class TestHashMapEHC {
 		Employee e2=new Employee(2,"Neha",10002);
 		Employee e3=new Employee(1,"Nidhi",10000);
 		Employee e4=new Employee(2,"Neha",10002);
-		
+		Employee e5=new Employee(3,"Yash",900000);
 		HashMap m=new HashMap();
 		
 		m.put(e1, "Employee1");//HashMap internally calls hashcode() to create a bucket for insertion
@@ -36,9 +36,11 @@ public class TestHashMapEHC {
 		
 		m.put(e4, "Employee4");//Since equals()also returns true,e1 is replaced by e3 and e2 is replaced by e4
 		
+		m.put(e5, "Employee5");
+		
 		System.out.println(m);
-		System.out.println(m.size());//Size is 2 because two unique hashcodes are stored as keys
-		System.out.println(m.containsKey(e1));
+		System.out.println("Map size "+m.size());//Size is 3 because three unique hashcodes are stored as keys
+		System.out.println(m.containsKey(e5));
 		System.out.println("REmoving e1"+m.remove(e1));//e3 is also removed along with e1
 		System.out.println(m);
 	}

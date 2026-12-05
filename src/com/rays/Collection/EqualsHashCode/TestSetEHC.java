@@ -20,7 +20,7 @@ public class TestSetEHC {
 		set.add(e4);//hashcode() is called,then equals() is called
 		
 		System.out.println(set.size());//Size=3
-		System.out.println(set.contains(e1));
+		System.out.println("Contains e1"+set.contains(e2));
 		System.out.println(set.remove(e4));
 		System.out.println(set.contains(e1));
 	}
