@@ -6,10 +6,11 @@ public class ReadFromConsole {
 	public static void main(String[] args) {
 		
 		Scanner sc=new Scanner(System.in);
-		
-		while(true) {
-			String name=sc.nextLine();
+		String name=sc.nextLine();
+		while(!name.equals("null")) {
 			System.out.println(name);
+			name=sc.nextLine();
+
 		}
 	}
 }

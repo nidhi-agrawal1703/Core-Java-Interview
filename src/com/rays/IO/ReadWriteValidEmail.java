@@ -21,7 +21,6 @@ public class ReadWriteValidEmail {
 			bw.write(email);
 			bw.newLine();
 		}
-		email=br.readLine();
 		br.close();
 		bw.close();
 		
