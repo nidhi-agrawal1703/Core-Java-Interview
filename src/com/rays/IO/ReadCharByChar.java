@@ -7,7 +7,7 @@ import java.io.IOException;
 /**
  * FileReader is used to read characters from a text file
  * FileWriter is used to write characters to a text file
- * 
+ * (-1) means end of file
  * @author Nidhi
  *
  */

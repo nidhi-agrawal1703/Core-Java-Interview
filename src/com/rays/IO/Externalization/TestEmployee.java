@@ -26,3 +26,11 @@ public class TestEmployee {
 		in.close();
 	}
 }
+//Externalization me hum khud decide karte hain ki 
+//object ka kaunsa data file me save hoga aur kaise read hoga.
+
+//- writeExternal() → Object ko file me likhne ke liye.
+//- readExternal() → File se object ko read karne ke liye.
+
+//transient variable bhi save ho sakta hai agar 
+//usse writeExternal() me manually write kiya ho.
